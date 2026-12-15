@@ -123,4 +123,4 @@ php examples/test_queue_rules.php
 
 </details>
 
-[Назад к главе 1](01-loop.md) · [Оглавление](../TABLE_OF_CONTENTS.md)
+[Назад к главе 1](01-loop.md) · [Оглавление](../TABLE_OF_CONTENTS.md) · [Дальше — контекст для агента](03-context.md)
