@@ -148,4 +148,4 @@ git diff --no-index lab/ch03/queue_rules.php lab/ch04/queue_rules.php > lab/ch04
 
 </details>
 
-[Назад к главе 3](03-context.md) · [Оглавление](../TABLE_OF_CONTENTS.md)
+[Назад к главе 3](03-context.md) · [Оглавление](../TABLE_OF_CONTENTS.md) · [Дальше — архитектурные границы](05-boundaries.md)
